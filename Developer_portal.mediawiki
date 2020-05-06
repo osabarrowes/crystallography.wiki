@@ -2,4 +2,4 @@ Landing page for wiki links related to the development of crystallography.
 
 '''Gantt Chart'''
 
-[[Gantt-Chart|Gantt_spreadsheed]]
+[[Gantt-Chart|Gantt_spreadsheet]]
