@@ -24,3 +24,6 @@
 :A multiblock structure which holds a slurry. Vats are made of structural blocks that influence their properties. Mainly used as a way to process ores and create mod-related materials.
 :;Electroplating Vat
 ::A Vat with an electroplating block used in its structure. Intended for use with the Dunker-Crane system, plating Vats imbue dunked items with properties based on the composition of their slurry.
+
+;Vat IO block
+: A block that provides input/output functionality between the Vat and a Tile Entity from another mod. Examples of these Tile Entities include conduits, pipes, and hoppers. 
