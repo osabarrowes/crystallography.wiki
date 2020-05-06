@@ -1,4 +1,4 @@
 Welcome to the crystallography wiki!
 
-[Developer_portal] Developer_portal
-[User_portal] User_portal
+[[Developer_portal|Developers]] 
+[[User_portal|Users]] 
