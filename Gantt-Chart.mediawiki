@@ -1,3 +1,8 @@
 '''This wikipage contains the google docs link to the Gantt Chart.'''
 
 [https://drive.google.com/file/d/1hSCqG2_BUZEFf79aqfbPtEkRUhXs3KBa/view?usp=sharing Gantt-Chart]
+
+'''Change Log'''
+06May20: Added entries for Sprints II, III, and IV 
+
+Created deliverables relating to Vat size, crystal formation, RF usage, and TE compatability 
