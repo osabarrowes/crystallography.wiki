@@ -1,0 +1,3 @@
+'''This wikipage contains the google docs linke to the Gantt Chart.'''
+
+[https://drive.google.com/file/d/1hSCqG2_BUZEFf79aqfbPtEkRUhXs3KBa/view?usp=sharing Gantt-Chart]
