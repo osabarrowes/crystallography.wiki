@@ -1,0 +1,6 @@
+'''''Glossary'''''
+; Catalyst : an item added to Vat solutions to speed up the mod process in the vat. i.e the doubling of ore.
+; Crystal : the product of a reaction taking place within a Vat. 
+; Heater : a block which is a component of the Vat. This block consumes fuel or RF (depends on tier) to raise the Vat's temperature. 
+; Submlimation Surface : a block which is a component of the Vat multiblock structure on which crystals grow during a reaction. 
+; Vat : A multiblock structure which holds a liquid and dissolved solids for use in the mod. 
