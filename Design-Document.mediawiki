@@ -1,0 +1,28 @@
+'''''Features outline'''''
+# Nanotubes
+## Carbon nanotube item skeletons
+### Made from coal/charcoal
+### ''Crafting process-cooked in vat or on seperate machine''
+### ''Used as crafting components only''
+### Can be used in Vat to create custom armor/tools ''and other items''
+## Carbon nonotube fabricator 
+# Circuits
+## Created from silicon crystals from the vat
+## Vat variant 
+## Smart Pylon variant
+### Contains options for configuring Smart Pylon functions
+## Circuit fabricator
+### SpaceChem inspired design for the dunker
+#### Program instructions for the Vat with a simple and accessible UI
+##### Graphical representation of path/functions
+##### Buttons
+#### ''Material processing slot for creating circuits''
+# Vat
+## Dunking Vats
+## Track and Claw
+### Programmed via circuits
+### Quarry like tile-entity Claw moves around on a track per circuit instructions
+#### Movement
+#### Dunking/raising
+##### Duration
+#### Deposits item in 'finished' bin
