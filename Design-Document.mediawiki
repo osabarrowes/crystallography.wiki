@@ -1,28 +1,57 @@
-'''''Features outline'''''
-# Nanotubes
-## Carbon nanotube item skeletons
-### Made from coal/charcoal
-### ''Crafting process-cooked in vat or on seperate machine''
-### ''Used as crafting components only''
-### Can be used in Vat to create custom armor/tools ''and other items''
-## Carbon nonotube fabricator 
-# Circuits
-## Created from silicon crystals from the vat
-## Vat variant 
-## Smart Pylon variant
-### Contains options for configuring Smart Pylon functions
-## Circuit fabricator
-### SpaceChem inspired design for the dunker
-#### Program instructions for the Vat with a simple and accessible UI
-##### Graphical representation of path/functions
-##### Buttons
-#### ''Material processing slot for creating circuits''
-# Vat
-## Dunking Vats
-## Track and Claw
-### Programmed via circuits
-### Quarry like tile-entity Claw moves around on a track per circuit instructions
-#### Movement
-#### Dunking/raising
-##### Duration
-#### Deposits item in 'finished' bin
+==Modules==
+#'''Vat'''
+#* Tiered multiblock structure for ore processing and mod crafting
+##* multiple adjustable parameters optimize a lightly RNG based process which yields 1+ ore output
+##* Some mod specific crafting happens in the Vat which allows tech tree progression
+#* Structure
+##; Slurry
+##: A solution of water and materials to be processed, which are dissolved into solution by dropping them in. Slurry volume caps at 64 blocks.
+##; Walls
+##: Constructed out of structural blocks whose quantity and placement influences the properties of the Vat. A vat can be any cuboid shape that meets the slurry volume requirement.
+#* Operation
+### Materials to be processed (usually ores) go into the Vat
+### A catalyst is added to the Slurry
+### Crystals form via nucleation at nucleation sites. Different catalysts activate different crystal formations.
+##* The rates and efficiencies of Vats are influenced by their construction and their properties.
+#* Properties
+##; Temperature
+##: Influences the speed of reactions in the Vat. Higher temperatures usually mean higher speeds. Higher temperatures require more power to maintain. The geometry of the slurry also influences the Vat: more exposed surface area means more heat loss per tick.
+##; Nucleation sites
+##: The surface of nucleation blocks act as nucleation sites. Crystals can only form at nucleation sites. The more nucleation sites a Vat has, the faster the Vat will deplete its slurry of materials, and the more formed crystals it can hold between harvestings.
+##; Geometry
+##: The size and shape of the Vat influences properties such as heat loss, capacity, nucleation rate, etc.
+
+#'''Nanotubes'''
+#* Item skeletons for use in the electroplating vat
+##* Made from carbon sources (coal, charcoal)
+##* Fabricated using the Carbon Nanotube Furnace (CNT Furnace)
+##* Includes armor, vanilla tool variants, and specialized mod specific tools
+#* CNT Furnace
+##* Crafting station for fabricating carbon nanotube item skeletons
+##* Consumes RF and a carbon source
+
+#'''World generation'''
+#* Catalysts are derived from plant based sources which can be found throughout the world
+#* More complex catalysts are obtained via crossbreeding base plants
+#* Catalysts are unique for each Vat reaction
+
+#'''Dunker-Crane System'''
+#* Non-colliding crane entity moves around on a track according to circuit instructions
+##* Circuit control of the dunker-crane operation usually yields more efficient and effective results
+#* Optional manual override
+#* Intended for use with the electroplating Vats
+#* The time spent in a Vat influences how much the item is affected by the properties of the Vat
+
+#'''Circuits'''
+#* A circuit is a crafted object which enhances the utility of certain mod structures.
+##* Circuits can be used to control and automate the Dunker-Crane system
+##* Circuits can be used to fine tune the behavior of Smart Pylons
+##* Circuits can be used to fine tune the behavior of some Vat structural blocks
+#* Circuits are crafted from materials obtained at the Vat, and are programmed on a circuit crafting terminal.
+##* The craftng terminal uses a visual programming language.
+
+#'''Pylons'''
+#* WIP
+
+#'''Lab Bench'''
+#: An experimentation station for prototyping the parameters and properties of various vat constructions without having to build the entire thing.

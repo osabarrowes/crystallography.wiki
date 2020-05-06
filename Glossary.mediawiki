@@ -17,8 +17,10 @@
 ::This block consumes fuel or RF (depends on tier) to raise the Vat's temperature. 
 :;Nucleation block
 ::Crystals can grow on the slurry contacting surfaces of nucleation blocks when the right conditions are met. Usually, this means the addition of a catalyst to a slurry.
+:;Electroplating block
+::Used in electroplating Vats. Consumes RF to activate the deposition of slurry particles onto the surface of dunked items.
 
 ;Vat 
 :A multiblock structure which holds a slurry. Vats are made of structural blocks that influence their properties. Mainly used as a way to process ores and create mod-related materials.
-:;Plating Vat
-::A Vat with a plating block used in its structure. Intended for use with the Dunker-Crane system, plating Vats imbue dunked items with properties based on the composition of their slurry.
+:;Electroplating Vat
+::A Vat with an electroplating block used in its structure. Intended for use with the Dunker-Crane system, plating Vats imbue dunked items with properties based on the composition of their slurry.
