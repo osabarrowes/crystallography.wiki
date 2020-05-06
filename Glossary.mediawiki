@@ -1,8 +1,11 @@
 ;Catalyst 
-:An item added to Vat solutions to speed up the mod process in the vat. i.e the doubling of ore.
+:An item added to Vat slurries to activate the process in the Vat. i.e the doubling of ore.
 
 ;Crystal 
-:The product of a reaction taking place within a Vat. 
+:The product of a reaction taking place within a Vat. Forms on the slurry contacting surfaces of nucleation blocks.
+
+;Dunker-Crane system
+:A player-programmable, mobile crane arm mounted on a track. Intended for use with plating Vats, the crane dunks held items into plating Vats to imbue them with properties based on the composition of the Vat's slurry.
 
 ;Slurry
 :A solution of processed materials (usually metals) and water which is contained within the vat.
@@ -16,4 +19,6 @@
 ::Crystals can grow on the slurry contacting surfaces of nucleation blocks when the right conditions are met. Usually, this means the addition of a catalyst to a slurry.
 
 ;Vat 
-:A multiblock structure which holds a liquid and dissolved solids for use in the mod. 
+:A multiblock structure which holds a slurry. Vats are made of structural blocks that influence their properties. Mainly used as a way to process ores and create mod-related materials.
+:;Plating Vat
+::A Vat with a plating block used in its structure. Intended for use with the Dunker-Crane system, plating Vats imbue dunked items with properties based on the composition of their slurry.
