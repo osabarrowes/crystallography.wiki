@@ -1,5 +1,6 @@
 '''''UML Diagrams'''''
 
 '''Crystallography Overview'''
+[[https://github.com/xenonni/crystallography/wiki/Crystallography_uml.png]]
 [[File:Crystallography_uml.png|center|caption]]
 '''''Crystallography UML Overview'''''
