@@ -2,10 +2,10 @@
 <dia:persistence xmlns:dia="http://www.lysator.liu.se/~alla/dia/">
   <dia:window role="dia-main-window">
     <dia:attribute name="xpos">
-      <dia:int val="2023"/>
+      <dia:int val="2043"/>
     </dia:attribute>
     <dia:attribute name="ypos">
-      <dia:int val="113"/>
+      <dia:int val="164"/>
     </dia:attribute>
     <dia:attribute name="width">
       <dia:int val="1496"/>
