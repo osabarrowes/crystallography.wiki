@@ -1,6 +1,14 @@
 '''''NecroDae Unresolved Design Questions'''''
 #pylons
 ##Good thing or Nah??
+#Heat blocks
+##As stands, we have heat blocks as part of the vat multiblock structure
+###Are these heaters configurable at their location, or at the vat controller
+####If configurable at location, is liquid heated in the immediate area?
+#####If so, is it distrubuted and how? How would we model this (sounds like heavy calculations)
+####If configurable at the vat controller 
+#####Does each contribute to a 'heat total' (see above) and are they individually configurable or configurable as a group
+#####What about mixed heat sources i.e a fuel heater, T1 RF heater, and T2 RF heater all in the same multiblock
 
 '''''xenonni Unresolved Design Questions'''''
 #are catalysts required for activation or do they just make it go faster?
