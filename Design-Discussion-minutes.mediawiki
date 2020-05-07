@@ -1,6 +1,10 @@
 '''Place Resolutions from Discussions on issues in [[Design-Discussion-TODO|Design-Discussion-TODO]] here.'''
 
 '''Example Format'''
+01Jan70
+#Necro had a clever joke about unix here, but I deleted it by mistake
+##Sorry necro
+#End of discussion
 
 07May20
 #Heaters! What are they and how do they work?
