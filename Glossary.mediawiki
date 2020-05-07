@@ -11,16 +11,20 @@
 :A solution of processed materials (usually metals) and water which is contained within the vat.
 :Note - if a slurry does not contain any processed materials, it is just water and is not referred to as a slurry.
 
-;Sturctural block
-:A type of block which is used in the construction of Vats. Sturctural blocks and their placement influence the properties of a Vat.
+;Component block
+:A type of block which is used in the construction of Vats. Sturctural components and their placement influence the passive properties of a Vat. Functional components and their placement influence the active properties of a Vat.
 :;Electroplating block
 ::Used in electroplating Vats. Consumes RF to activate the deposition of slurry particles onto the surface of dunked items.
 :;Heater 
 ::This block consumes fuel or RF (depends on tier) to raise the Vat's temperature. 
 :;Nucleation block
 ::Crystals can grow on the slurry contacting surfaces of nucleation blocks when the right conditions are met. Usually, this means the addition of a catalyst to a slurry.
-:;Vat IO block
+:;Vat IO block (Leach)
 ::A block that provides input/output functionality between the Vat and a Tile Entity from another mod. Examples of these Tile Entities include conduits, pipes, and hoppers. 
+:;Structural block
+::A relatively inert and insulating block. Comprises the bulk of Vat structures.
+:;Transparent Structural block
+::A relatively inert and somewhat insulating block. Works similar to structural blocks.
 
 ;Vat 
 :A multiblock structure which holds a slurry. Vats are made of structural blocks that influence their properties. Mainly used as a way to process ores and create mod-related materials.
