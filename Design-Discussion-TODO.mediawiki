@@ -4,4 +4,45 @@
 
 '''''xenonni Unresolved Design Questions'''''
 #are catalysts required for activation or do they just make it go faster?
-#*in real chemistry, catalysts make reactions proceed faster. but in the design document we had the catalyst act essentialy as the trigger to fire crystalization.
+#*in real chemistry, catalysts make reactions proceed faster. but in the design document we had the catalyst act essentially as the trigger to fire crystallization.
+
+#structural blocks: 
+#*do they do anything other than fill space
+#*transparent structural blocks where on the gantt chart?
+#*'structural block' in the glossary is not how we're using it on the gantt chart
+'''all blocks used to build the vat are Vat Components'''
+'''structural blocks are Vat Structural Components'''
+'''vat components that 'do something' are Vat Functional Components'''
+
+#modifying heat output of furnaces: available for 'vanilla' functionality? if so, how?
+#*is the vanilla furnace a valid structural block?
+#**if not, do we need to add a mod furnace that works like the vanilla one but can be integrated with out vat?
+
+#multiblock validation algorithm
+#*good chance I'll just go whacky on this one but watch here for discussion if it crops up
+
+#temperature control: how does it happen
+##thermostat block, a functional structural component?
+##or simply based off number of heaters
+##or based off RF/t
+##or based off a GUI of the RF powered furnaces?
+#*or some combination of all of the above
+#*if options a or c, how do we integrate analog furnaces?
+
+#RNG: what is being randomized
+#*we should make a full list of vat parameters and how they're affected by the world seed
+#*world seed algorithm: what is the range for world seeds?
+
+#tier list needs to be more well defined before we can quantify it in sprints - i.e. what are all the T1 blocks? what are all the T2 blocks?
+#*a tech tree (UML) would probably solve this
+
+#when a vat completes a reaction, i.e. forms a crystal. is slurry consumed or not? is water depleted or not?
+
+#furnace? heater? terminology inconsistent for functional structural component
+
+#Vat I/O block needs a name, 
+#*can it be interacted with directly? i.e. does it have a GUI?
+
+#wiki Formatting issues (specifically glossary)
+#*are the subheaders I've included in the glossary easily visible enough or should we use a different scheme for organizing components?
+#*if the subheaders aren't clear should we just list every term out and explicitly say *see components* for blocks that are components?
