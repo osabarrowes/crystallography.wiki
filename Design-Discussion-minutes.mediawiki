@@ -1,1 +1,8 @@
-'''Place Resolutions from Discussions on issues in [[Design-Discussion-TODO|Design-Discussion-TODO]] here.'''.
+'''Place Resolutions from Discussions on issues in [[Design-Discussion-TODO|Design-Discussion-TODO]] here.'''
+
+'''Example Format'''
+
+#01Jan70
+##We discussed counting today as Day 1 of the rest of time. 
+###Long Live Unix time
+#End of Discussion. 
