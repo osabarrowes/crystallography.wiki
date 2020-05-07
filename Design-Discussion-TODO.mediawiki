@@ -1,3 +1,5 @@
+'''Previously Discussed Design Questions: [[Design-Discussion-minutes|Design-Discussion-resolutions]]
+
 '''''Priority discussion Points (Common Design Concerns)'''''
 #Heat mechanics
 
