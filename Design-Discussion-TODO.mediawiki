@@ -10,6 +10,7 @@
 #*do they do anything other than fill space
 #*transparent structural blocks where on the gantt chart?
 #*'structural block' in the glossary is not how we're using it on the gantt chart
+'''TODO: incorporate into glossary'''
 '''all blocks used to build the vat are Vat Components'''
 '''structural blocks are Vat Structural Components'''
 '''vat components that 'do something' are Vat Functional Components'''
