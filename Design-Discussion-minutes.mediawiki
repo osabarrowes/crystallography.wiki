@@ -2,7 +2,26 @@
 
 '''Example Format'''
 
-#01Jan70
-##We discussed counting today as Day 1 of the rest of time. 
-###Long Live Unix time
-##End of Discussion. 
+07May20
+#Heaters! What are they and how do they work?
+## Heat units exist (calories) and are the energy it takes to raise a fixed amount of water by a fixed number of degrees (celsius, of course)
+## Higher tier heaters output higher calories per tick
+## Most of the furnaces will be powered by RF
+### But the lowest one should be fuel powered, and it must touch air because combustion
+## Heaters give heat to all water blocks that are 26-connected (x +-1, y +-1, z +-1)
+### https://en.wikipedia.org/wiki/Pixel_connectivity
+### because heaters, and all components, must be contiguous with the outer shell of the Vat, the maximum number of blocks a heater can give heat to is 25 (3^3 = 27, 27 - 2 (heater and connecting block) = 25)
+## '''Component blocks inside the bath must be contiguous with the external structure!'''
+### This is a departure from previous design.
+## Larger vats may have multiple heaters. Heaters can stack! i.e. multiple heaters can heat one water block.
+### we treat the vat as one homogenous element, having a uniformly distributed temperature
+#### if we get really bored, we could try implementing a finite element model, but minecraft is probably not up to task of simulating this.
+#Here's some pseudoscience equations to describe the heat in the vat as a function of time:
+## Heat in the vat as a function of time = rate of heat entering the vat - rate of heat leaving the vat
+### heat entering the vat = heat entering the water / volume of the water
+#### heat entering the water = sum of (for each water block, number of 26-connected heaters * sum of heater outputs)
+### heat dissipation algorithm - WIP, but here's some considerations
+#### biome sensitive? i.e. ambient temperature
+#### insulation factors - for all structural components?
+#### more surface area and exposure to air means more heat loss
+# Insulation is what we were talking about when we left off
