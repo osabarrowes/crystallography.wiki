@@ -2,10 +2,10 @@
 <dia:persistence xmlns:dia="http://www.lysator.liu.se/~alla/dia/">
   <dia:window role="dia-main-window">
     <dia:attribute name="xpos">
-      <dia:int val="131"/>
+      <dia:int val="2023"/>
     </dia:attribute>
     <dia:attribute name="ypos">
-      <dia:int val="90"/>
+      <dia:int val="113"/>
     </dia:attribute>
     <dia:attribute name="width">
       <dia:int val="1496"/>
@@ -36,7 +36,9 @@
   </dia:window>
   <dia:list role="recent-files">
     <dia:attribute name="listvalue">
-      <dia:string>#C:\Users\joshu\Desktop\wiki\wiki_update_tools\Dia_Windows\DiaPortable\Data\Crystallography.dia
+      <dia:string>#C:\Users\joshu\Desktop\wiki\crystallography.wiki\wiki_update_tools\Dia_Windows\DiaPortable\Data\Crystallography_uml.dia
+C:\Users\joshu\Desktop\wiki\crystallography.wiki\wiki_update_tools\Dia_Windows\DiaPortable\Data\Crystallography.dia
+C:\Users\joshu\Desktop\wiki\wiki_update_tools\Dia_Windows\DiaPortable\Data\Crystallography.dia
 C:\Users\joshu\Desktop\wiki\wiki_update_tools\Dia_Windows\DiaPortable\Data\Vat.dia#</dia:string>
     </dia:attribute>
   </dia:list>
@@ -88,7 +90,7 @@ C:\Users\joshu\Desktop\wiki\wiki_update_tools\Dia_Windows\DiaPortable\Data\Vat.d
   </dia:integer>
   <dia:integer role="export-filter">
     <dia:attribute name="intvalue">
-      <dia:int val="0"/>
+      <dia:int val="2"/>
     </dia:attribute>
   </dia:integer>
   <dia:integer role="recent_documents_list_size">
@@ -104,6 +106,11 @@ C:\Users\joshu\Desktop\wiki\wiki_update_tools\Dia_Windows\DiaPortable\Data\Vat.d
   <dia:integer role="diagram_tree_obj_sort">
     <dia:attribute name="intvalue">
       <dia:int val="2"/>
+    </dia:attribute>
+  </dia:integer>
+  <dia:integer role="import-filter">
+    <dia:attribute name="intvalue">
+      <dia:int val="0"/>
     </dia:attribute>
   </dia:integer>
   <dia:real role="start-arrow-width">
