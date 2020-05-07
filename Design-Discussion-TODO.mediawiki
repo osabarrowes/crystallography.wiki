@@ -1,3 +1,7 @@
 '''''NecroDae Unresolved Design Questions'''''
 #pylons
 ##Good thing or Nah??
+
+'''''xenonni Unresolved Design Questions'''''
+#are catalysts required for activation or do they just make it go faster?
+#in real chemistry, catalysts make reactions proceed faster. but in the design document we had the catalyst act essentialy as the trigger to fire crystalization.
