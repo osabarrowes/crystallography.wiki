@@ -1,3 +1,6 @@
+'''''Priority discussion Points (Common Design Concerns)'''''
+#Heat mechanics
+
 '''''NecroDae Unresolved Design Questions'''''
 #pylons
 ##Good thing or Nah??
@@ -49,11 +52,13 @@
 #*a tech tree (UML) would probably solve this
 
 #when a vat completes a reaction, i.e. forms a crystal. is slurry consumed or not? is water depleted or not?
+## {{font color| red | (Necro) slurry is consumed, water is not. The components of the slurry should be stored data. i.e consume 1 unit of iron ore from the slurry to make 1 crystal}}
 
 #furnace? heater? terminology inconsistent for functional structural component
 
 #Vat I/O block needs a name, 
 #*can it be interacted with directly? i.e. does it have a GUI?
+#* {{font color| red | (Necro) Vat IO block is a class of blocks or a block that accepts multiple connections. This is where you would stick an EnderIO conduit on for instance. No it would not have a GUI}}
 
 #wiki Formatting issues (specifically glossary)
 #*are the subheaders I've included in the glossary easily visible enough or should we use a different scheme for organizing components?
