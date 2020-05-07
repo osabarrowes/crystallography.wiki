@@ -12,6 +12,11 @@
 ####If configurable at the vat controller 
 #####Does each contribute to a 'heat total' (see above) and are they individually configurable or configurable as a group
 #####What about mixed heat sources i.e a fuel heater, T1 RF heater, and T2 RF heater all in the same multiblock
+#catalyst consumption
+##Strictly Speaking a catalyst is a compound that "Speeds up the rate of a reaction without being consumed in the reaction"
+###This being said, catalysts should be a managed resource. 
+####Would recommend a % chance of a catalyst being 'denatured' in the reaction. It is not a part of the reaction, but some catalyst might be destroyed 
+#####This 'denaturing' mechanic will be an important component of the heat system as well. If the heat is too high, we either increase the rate catalysts are denatured or they are not functional at all. 
 
 '''''xenonni Unresolved Design Questions'''''
 #are catalysts required for activation or do they just make it go faster?
