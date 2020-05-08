@@ -32,3 +32,16 @@
 # Insulation is what we were talking about when we left off
 
 # We discussed catalysts extensively. growing them from crops is not very interesting, so it would be good to have some other way to obtain them. Still up in the air-revisit.
+
+'''Resolutions'''
+'''Q:''' are catalysts required for activation or do they just make it go faster?
+:'''A:''' Catalysts are not required for activation. They make the Vat reactions happen faster.
+
+'''Q:''' Structural blocks: do they do anything other than fill space?
+:'''A:''' Structural component blocks only influence passive properties of the vat (i.e. heat loss).
+
+'''Q:''' How are heaters' output controlled?
+:'''A:''' Collectively, through a UI asssociated with a vat control system.
+
+'''Q:''' When a vat completes a reaction, i.e. forms a crystal. is slurry consumed or not? is water depleted or not?
+:'''A:''' The solvent is NOT depleted by vat reactions (water in this case). Solutes (items dissolved in the slurry) are.
