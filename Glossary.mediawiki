@@ -1,33 +1,39 @@
 ;Catalyst 
 :An item added to Vat slurries to activate the process in the Vat. i.e the doubling of ore.
 
+;Component block
+:A type of block which is used in the construction of Vats. Sturctural components and their placement influence the passive properties of a Vat. Functional components and their placement influence the active properties of a Vat.
+
 ;Crystal 
-:The product of a reaction taking place within a Vat. Forms on the slurry contacting surfaces of nucleation blocks.
+:The product of a reaction taking place within a Vat. Forms on the slurry-contacting surfaces of nucleation blocks.
 
 ;Dunker-Crane system
 :A player-programmable, mobile crane arm mounted on a track. Intended for use with plating Vats, the crane dunks held items into plating Vats to imbue them with properties based on the composition of the Vat's slurry.
+
+;Electroplating block
+:A functional component used in electroplating Vats. Consumes RF to activate the deposition of slurry particles onto the surface of dunked items, imbueing items with properties based on the composition of the slurry.
+
+;Electroplating Vat
+:A Vat with an electroplating block as a component. Intended for use with the Dunker-Crane system, electroplating Vats imbue dunked items with properties based on the composition of their slurry.
+
+;Heater 
+:A functional component. This block consumes fuel or RF (depends on tier) to raise the Vat's temperature. 
+
+;Nucleation block
+:A functional component. Crystals can grow on the slurry contacting surfaces of nucleation blocks.
 
 ;Slurry
 :A solution of processed materials (usually metals) and water which is contained within the vat.
 :Note - if a slurry does not contain any processed materials, it is just water and is not referred to as a slurry.
 
-;Component block
-:A type of block which is used in the construction of Vats. Sturctural components and their placement influence the passive properties of a Vat. Functional components and their placement influence the active properties of a Vat.
-:;Electroplating block
-::Used in electroplating Vats. Consumes RF to activate the deposition of slurry particles onto the surface of dunked items.
-:;Heater 
-::This block consumes fuel or RF (depends on tier) to raise the Vat's temperature. 
-:;Nucleation block
-::Crystals can grow on the slurry contacting surfaces of nucleation blocks when the right conditions are met. Usually, this means the addition of a catalyst to a slurry.
-:;Vat IO block (Leach)
-::A block that provides input/output functionality between the Vat and a Tile Entity from another mod. Examples of these Tile Entities include conduits, pipes, and hoppers. 
-:;Structural block
-::A relatively inert and insulating block. Comprises the bulk of Vat structures.
-:;Transparent Structural block
-::A relatively inert and somewhat insulating block. Works similar to structural blocks.
+;Structural block
+:A structural component. A relatively inert and insulating block. Comprises the bulk of Vat structures.
+
+;Transparent Structural block
+:A structural component. A relatively inert and somewhat insulating block. Works similar to structural blocks.
 
 ;Vat 
-:A multiblock structure which holds a slurry. Vats are made of structural blocks that influence their properties. Mainly used as a way to process ores and create mod-related materials.
-:;Electroplating Vat
-::A Vat with an electroplating block used in its structure. Intended for use with the Dunker-Crane system, plating Vats imbue dunked items with properties based on the composition of their slurry.
+:A multiblock structure which holds a slurry. Vats are made of component blocks that influence their properties. Mainly used as a way to process ores and create mod-related materials.
 
+;Vat IO block (Leach)
+:A functional component. This block that provides input/output functionality between the Vat and a Tile Entity from another mod. Examples of these Tile Entities include conduits, pipes, and hoppers. 
