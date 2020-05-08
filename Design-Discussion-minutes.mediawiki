@@ -30,3 +30,5 @@
 #### insulation factors - for all structural components?
 #### more surface area and exposure to air means more heat loss
 # Insulation is what we were talking about when we left off
+
+# We discussed catalysts extensively. growing them from crops is not very interesting, so it would be good to have some other way to obtain them. Still up in the air-revisit.
