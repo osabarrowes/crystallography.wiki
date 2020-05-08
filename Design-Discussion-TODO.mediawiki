@@ -2,6 +2,9 @@
 
 '''''Priority discussion Points (Common Design Concerns)'''''
 #Heat mechanics
+##modifying heat output of furnaces: available for fuel burning furnaces?
+##*is the vanilla furnace a vat component?
+##**if not, do we need to add a mod furnace that is?
 
 '''''NecroDae Unresolved Design Questions'''''
 #pylons
@@ -14,10 +17,18 @@
 #####This 'denaturing' mechanic will be an important component of the heat system as well. If the heat is too high, we either increase the rate catalysts are denatured or they are not functional at all. 
 
 '''''xenonni Unresolved Design Questions'''''
-#component blocks: 
-#modifying heat output of furnaces: available for fuel burning furnaces?
-#*is the vanilla furnace a vat component?
-#**if not, do we need to add a mod furnace that is?
+#tier list needs to be more well defined before we can quantify it in sprints - i.e. what are all the T1 blocks? what are all the T2 blocks?
+#*a tech tree (UML?) would probably solve this
+#*I really think we need a tech tree
+
+# we previously discussed the implementation of a "universal solvent" for the base of the slurry. 
+#* the idea was to make it so that, aesthetically, anything can be dissolved in the solution: from andesite to end stone or any other ideas we come up with
+#* how do we explain that the universal solvent doesn't dissolve the T1 blocks, all made of mundane vanilla materials?
+#*# one soln could be to make the universal solvent an upgraded solvent, and have water as the low tier solvent. 
+#*#* So if you use universal solvent on your T1 vat structural components, it dissolves the blocks away and eats a hole in the ground.
+#*#* interesting progression aesthetically but maybe functionally it's actually just an annoying mechanic? if it's inserted at the right point in the tech tree i.e. when players are rebuilding their vats anyways, then I think it would be fine
+#*#* interesting progression functionally too. something to consider when building the tech tree
+#*# another solution could be to hand-wave it away with 'it just works' (I don't like this) and let the universal solvent be what they use from the beginning
 
 #multiblock validation algorithm
 #*good chance I'll just go whacky on this one but watch here for discussion if it crops up
@@ -27,9 +38,6 @@
 #RNG: what is being randomized?
 #*we should make a full list of vat parameters and how they're affected by the world seed
 #*world seed algorithm: what is the range for world seeds?
-
-#tier list needs to be more well defined before we can quantify it in sprints - i.e. what are all the T1 blocks? what are all the T2 blocks?
-#*a tech tree (UML) would probably solve this
 
 #Vat I/O block needs a name
 #*can it be interacted with directly? i.e. does it have a GUI?
