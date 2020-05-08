@@ -34,6 +34,7 @@
 # We discussed catalysts extensively. growing them from crops is not very interesting, so it would be good to have some other way to obtain them. Still up in the air-revisit.
 
 '''Resolutions'''
+
 '''Q:''' are catalysts required for activation or do they just make it go faster?
 :'''A:''' Catalysts are not required for activation. They make the Vat reactions happen faster.
 
