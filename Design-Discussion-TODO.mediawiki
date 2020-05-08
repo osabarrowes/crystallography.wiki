@@ -6,67 +6,32 @@
 '''''NecroDae Unresolved Design Questions'''''
 #pylons
 ##Good thing or Nah??
-#Heat blocks
-##As stands, we have heat blocks as part of the vat multiblock structure
-###Are these heaters configurable at their location, or at the vat controller
-####If configurable at location, is liquid heated in the immediate area?
-#####If so, is it distrubuted and how? How would we model this (sounds like heavy calculations)
-####If configurable at the vat controller 
-#####Does each contribute to a 'heat total' (see above) and are they individually configurable or configurable as a group
-#####What about mixed heat sources i.e a fuel heater, T1 RF heater, and T2 RF heater all in the same multiblock
 #catalyst consumption
 ##Strictly Speaking a catalyst is a compound that "Speeds up the rate of a reaction without being consumed in the reaction"
 ###This being said, catalysts should be a managed resource. 
 ####Would recommend a % chance of a catalyst being 'denatured' in the reaction. It is not a part of the reaction, but some catalyst might be destroyed 
+#### (xenonni) the player should have some way of quickly assessing the state of catalyst in a vat, as its presence or absence if not quickly detected could lead to an unintended bad time
 #####This 'denaturing' mechanic will be an important component of the heat system as well. If the heat is too high, we either increase the rate catalysts are denatured or they are not functional at all. 
 
 '''''xenonni Unresolved Design Questions'''''
-#are catalysts required for activation or do they just make it go faster?
-#*in real chemistry, catalysts make reactions proceed faster. but in the design document we had the catalyst act essentially as the trigger to fire crystallization.
-
-#structural blocks: 
-#*do they do anything other than fill space
-#*transparent structural blocks where on the gantt chart?
-#*'structural block' in the glossary is not how we're using it on the gantt chart
-'''TODO: incorporate into glossary'''
-
-'''all blocks used to build the vat are Vat Components'''
-
-'''structural blocks are Vat Structural Components'''
-
-'''vat components that 'do something' are Vat Functional Components'''
-
-#modifying heat output of furnaces: available for 'vanilla' functionality? if so, how?
-#*is the vanilla furnace a valid structural block?
-#**if not, do we need to add a mod furnace that works like the vanilla one but can be integrated with out vat?
+#component blocks: 
+#modifying heat output of furnaces: available for fuel burning furnaces?
+#*is the vanilla furnace a vat component?
+#**if not, do we need to add a mod furnace that is?
 
 #multiblock validation algorithm
 #*good chance I'll just go whacky on this one but watch here for discussion if it crops up
 
-#temperature control: how does it happen
-##thermostat block, a functional structural component?
-##or simply based off number of heaters
-##or based off RF/t
-##or based off a GUI of the RF powered furnaces?
-#*or some combination of all of the above
-#*if options a or c, how do we integrate analog furnaces?
+#should we implement a thermostat block as a functional structural component?
 
-#RNG: what is being randomized
+#RNG: what is being randomized?
 #*we should make a full list of vat parameters and how they're affected by the world seed
 #*world seed algorithm: what is the range for world seeds?
 
 #tier list needs to be more well defined before we can quantify it in sprints - i.e. what are all the T1 blocks? what are all the T2 blocks?
 #*a tech tree (UML) would probably solve this
 
-#when a vat completes a reaction, i.e. forms a crystal. is slurry consumed or not? is water depleted or not?
-## (Necro) slurry is consumed, water is not. The components of the slurry should be stored data. i.e consume 1 unit of iron ore from the slurry to make 1 crystal
-
-#furnace? heater? terminology inconsistent for functional structural component
-
-#Vat I/O block needs a name, 
+#Vat I/O block needs a name
 #*can it be interacted with directly? i.e. does it have a GUI?
 #* (Necro) Vat IO block is a class of blocks or a block that accepts multiple connections. This is where you would stick an EnderIO conduit on for instance. No it would not have a GUI
-
-#wiki Formatting issues (specifically glossary)
-#*are the subheaders I've included in the glossary easily visible enough or should we use a different scheme for organizing components?
-#*if the subheaders aren't clear should we just list every term out and explicitly say *see components* for blocks that are components?
+#* (xenonni) so this works like a valve on railcraft tanks, which is why you wanted to call it a valve?
