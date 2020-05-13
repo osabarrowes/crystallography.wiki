@@ -4,6 +4,9 @@
 ;Component block
 :A type of block which is used in the construction of Vats. Sturctural components and their placement influence the passive properties of a Vat. Functional components and their placement influence the active properties of a Vat.
 
+:Controller block
+;A functional Vat component which controls the Vat. All Vats require a controller, which handles information related to the operation of the Vat.
+
 ;Crystal 
 :The product of a reaction taking place within a Vat. Forms on the slurry-contacting surfaces of nucleation blocks.
 

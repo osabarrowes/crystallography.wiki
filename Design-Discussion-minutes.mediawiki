@@ -7,6 +7,15 @@
 ##Sorry necro
 #End of discussion
 
+11May20
+# We formalized the concept of the controller into a block. This block is the main UI for the Vat.
+# The controller block will have a GUI which shows at least:
+## The amount of fuel inside each combustion heater in the vat
+## The RF/t consumption of each electric heater in the vat
+## The overall temperature of the Vat
+### Reported value error margins reduce at higher tiers
+### The temperature can also be set by the vat controller
+
 07May20
 #Heaters! What are they and how do they work?
 ## Heat units exist (calories) and are the energy it takes to raise a fixed amount of water by a fixed number of degrees (celsius, of course)
